@@ -11,6 +11,7 @@
 
 ## Featured projects
 
+- **[pipeline-security-lab](https://github.com/JamesOjo1/pipeline-security-lab)** — CI/CD pipeline security lab: GitLab CI security gates (SAST, dependency and container scanning, OWASP ZAP DAST) with a policy gate that fails builds on critical findings, hardened Docker/Kubernetes, mapped to NIST 800-53 themes. The gate caught real critical base-image CVEs in CI; the fix was a newer base image, not a weaker gate.
 - **[secure-aws-baseline-terraform](https://github.com/JamesOjo1/secure-aws-baseline-terraform)** — Hardened AWS baseline in Terraform: multi-region CloudTrail audit logging, KMS encryption, S3 public-access blocks and access logging, VPC flow logs, least-privilege IAM, mapped to NIST 800-53 control themes. CI runs Terraform fmt/validate and a Checkov scan on every change.
 - **[python-security-automation-linux-recovery](https://github.com/JamesOjo1/python-security-automation-linux-recovery)** — Dependency-free Python security automation: SSH brute-force log analysis, vulnerability triage, and Linux recovery verification checks, with a reproducible incident lab and unit tests.
 
